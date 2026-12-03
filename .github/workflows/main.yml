@@ -11,16 +11,16 @@ jobs:
 
     steps:
       - name: checkout repository
-        uses: actions/checkout@v4
+        run: actions/checkout@v4
 
       - name: show files
-        uses: ls -la
+        run: ls -la
 
       - name: check disk size
-        uses: df -h
+        run: df -h
 
       - name: check bin
-        uses: ls -la /usr/bin
+        run: ls -la /usr/bin
 
       - name: run tests
-        uses: pytest
+        run: pytest
