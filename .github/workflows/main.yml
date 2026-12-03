@@ -1,0 +1,26 @@
+name: CI manual pipeline
+
+on: 
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v4
+
+      - name: show files
+        uses: ls -la
+
+      - name: check disk size
+        uses: df -h
+
+      - name: check bin
+        uses: ls -la /usr/bin
+
+      - name: run tests
+        uses: pytest
