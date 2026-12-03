@@ -20,8 +20,5 @@ jobs:
       - name: check disk size
         run: df -h
 
-      - name: check bin
-        run: ls -la /usr/bin
-
       - name: run tests
         run: pytest
