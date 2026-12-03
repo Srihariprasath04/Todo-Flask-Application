@@ -8,14 +8,17 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: checkout repository
+        uses: actions/checkout@v4
+        
       - name: show files
         run: ls -la
+              
+      - name: check disk size
+        run: df -h
 
       - name: install dependencies
         run: pip install -r requirements.txt
-        
-      - name: check disk size
-        run: df -h
 
       - name: run tests
         run: pytest
