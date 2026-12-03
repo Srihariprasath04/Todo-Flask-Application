@@ -1,9 +1,7 @@
 name: CI manual pipeline
 
 on: 
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   test:
