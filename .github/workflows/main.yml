@@ -8,9 +8,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: checkout repository
-        run: actions/checkout@v4
-
       - name: show files
         run: ls -la
 
